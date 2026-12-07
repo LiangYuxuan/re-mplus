@@ -6,7 +6,10 @@ import seasons from '../data/generated/seasons.json' with { type: 'json' };
 import specializations from '../data/generated/specializations.json' with { type: 'json' };
 
 import type {
-    Run, Character, AnalyseInput, RioData,
+    Run,
+    Character,
+    AnalyseInput,
+    RioData,
 } from '../core/types.ts';
 import type Characters from './types/Characters.ts';
 import type Runs from './types/Runs.ts';

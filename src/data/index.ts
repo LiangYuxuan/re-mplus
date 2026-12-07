@@ -269,7 +269,9 @@ await timesSeries(expansionLength, async (i: number) => {
                 slug: season.slug,
                 expansion: expansionLength - i,
                 dungeons: season.dungeons.map(({
-                    id: rioID, challenge_mode_id: challengeMapID, slug,
+                    id: rioID,
+                    challenge_mode_id: challengeMapID,
+                    slug,
                 }) => ({
                     rioID,
                     challengeMapID,
