@@ -2,7 +2,12 @@ import assert from 'node:assert';
 
 import decompressImage from './dxt.ts';
 
-type RGBAColor = [number, number, number, number];
+type RGBAColor = [
+    number,
+    number,
+    number,
+    number,
+];
 
 interface MipmapData {
     rgba: Uint8Array,

@@ -26,7 +26,10 @@ const calculateStandardDeviation = (data: number[]) => {
 
 export default (data: AnalyseInput[]): AnalyseResult[] => {
     const analyzedData = data.map(({
-        key, scores, min, max,
+        key,
+        scores,
+        min,
+        max,
     }): AnalyseResult => {
         if (scores.length < 1) {
             return {

@@ -6,7 +6,12 @@ type DXTFormat = 'DXT1' | 'DXT3' | 'DXT5';
 
 interface DXT565Data {
     value: number,
-    color: [number, number, number, number],
+    color: [
+        number,
+        number,
+        number,
+        number,
+    ],
 }
 
 const unpack565 = (data: Uint8Array, offset: number): DXT565Data => {
